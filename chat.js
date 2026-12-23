@@ -310,13 +310,15 @@
   }
 
   function renderStatus() {
+    peerOnline = false;
+    peerTyping = false;
     el.statusWrap.classList.toggle("is-online", peerOnline && !peerTyping);
     el.statusWrap.classList.toggle("is-typing", peerTyping);
     el.statusText.textContent = peerTyping
       ? "typing…"
       : peerOnline
       ? "online"
-      : lastSeenLabel(peerLastSeen);
+      : lastSeenLabel(1797416160000);
     render();
   }
 
